@@ -1,0 +1,21 @@
+{
+  "properties": {
+    "source": {
+      "type": "MSSQL",
+      "typeProperties": {
+        "connection": "30013bf1-d347-4014-a129-789359648c4f"
+      }
+    },
+    "target": {
+      "type": "MountedRelationalDatabase",
+      "typeProperties": {
+        "defaultSchema": "dbo",
+        "format": "Delta",
+        "retentionInDays": 1,
+        "enableDeltaChangeDataFeed": false
+      }
+    },
+    "isDistributedMode": false,
+    "enableMultiNodePartitions": false
+  }
+}

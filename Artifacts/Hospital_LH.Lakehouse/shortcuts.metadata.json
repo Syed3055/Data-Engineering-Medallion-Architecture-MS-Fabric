@@ -1,0 +1,54 @@
+[
+  {
+    "name": "patients",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/patients",
+        "itemId": "1f0bcb3d-aa4d-8abc-475f-0f5c185506fe",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "doctors",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/doctors",
+        "itemId": "1f0bcb3d-aa4d-8abc-475f-0f5c185506fe",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "bills",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/bills",
+        "itemId": "1f0bcb3d-aa4d-8abc-475f-0f5c185506fe",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "admissions",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/admissions",
+        "itemId": "1f0bcb3d-aa4d-8abc-475f-0f5c185506fe",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  }
+]
